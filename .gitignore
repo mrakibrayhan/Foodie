@@ -1,0 +1,5 @@
+out/
+bin/
+*.class
+# runtime data (contains passwords)
+*.txt
